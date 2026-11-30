@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Management System</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <h1>User Management System</h1>
+ 
+    <h2>Add New User</h2>
+
+        <form id="userForm">		
+		<label>Name:</label>
+		<input type="text" id="name" placeholder="Enter Name" required>
+
+		<label>Email:</label>
+		<input type="email" id="email" placeholder="Enter Email" required>
+
+		<label>Phone:</label>
+		<input type="text" id="phone"
+		       placeholder="Enter Phone Number"
+		       pattern="[0-9]{10}"
+		       maxlength="10"
+		       required>
+
+        <button type="submit">Add User</button>
+    </form>
+
+    <h2>Users List</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="userTable">
+        </tbody>
+    </table>
+	
+	<script defer src="script.js"></script>
+</body>
+</html>
